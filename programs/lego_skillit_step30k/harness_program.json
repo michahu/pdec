@@ -1,0 +1,11 @@
+{
+ "task": "synth",
+ "revision": null,
+ "program": {
+  "match_tok": 1.0,
+  "task_tok": 1.0,
+  "coverage": 1.0,
+  "match_seq": 1.0,
+  "failures": []
+ }
+}

@@ -1,0 +1,5 @@
+def predict(tokens):
+    tokens = [t.strip() for t in tokens]
+    q = tokens.index("Output:")
+    ans = None
+    return [ans if i == q + 3 else None for i in range(len(tokens))]

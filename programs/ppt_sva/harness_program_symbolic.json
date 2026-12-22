@@ -1,0 +1,109 @@
+{
+ "task": "sva_all",
+ "revision": null,
+ "program": {
+  "match": 0.8818359375,
+  "coverage": 1.0,
+  "logit_diff_corr": NaN,
+  "n_model_errors": 121,
+  "match_on_model_errors": 0.0,
+  "oracle_grammar_baseline": {
+   "match": 0.8818359375,
+   "logit_diff_corr": null,
+   "match_on_model_errors": 0.0
+  },
+  "n": 1024,
+  "failures": [
+   {
+    "context": "The friends that the guards visit have. The uncle has. The carpenter is. The singer that the dancers forgive",
+    "model_prefers": " do",
+    "model_logit_diff": -0.781,
+    "program": " does"
+   },
+   {
+    "context": "The singer that the executives are. The doctor that the architects like",
+    "model_prefers": " do",
+    "model_logit_diff": -1.033,
+    "program": " does"
+   },
+   {
+    "context": "The athletes have. The athlete that the dancer praises",
+    "model_prefers": " do",
+    "model_logit_diff": -1.407,
+    "program": " does"
+   },
+   {
+    "context": "The farmers are. The carpenter is. The victim beside the cat does. The boys that the dancer",
+    "model_prefers": " are",
+    "model_logit_diff": -0.229,
+    "program": " is"
+   },
+   {
+    "context": "he aunt that the architects are. The aunts that the drivers inform do. The girl has. The carpenter that the dancers like",
+    "model_prefers": " are",
+    "model_logit_diff": -0.837,
+    "program": " is"
+   },
+   {
+    "context": "The victim that the driver calls",
+    "model_prefers": " do",
+    "model_logit_diff": -0.574,
+    "program": " does"
+   },
+   {
+    "context": "The fathers beside the bike do. The singer that the parents forgive",
+    "model_prefers": " go",
+    "model_logit_diff": -1.924,
+    "program": " goes"
+   },
+   {
+    "context": "The guys that the chefs have. The girls that the executive",
+    "model_prefers": " go",
+    "model_logit_diff": -0.958,
+    "program": " goes"
+   },
+   {
+    "context": "The mothers that the dancer",
+    "model_prefers": " are",
+    "model_logit_diff": -0.081,
+    "program": " is"
+   },
+   {
+    "context": "The athletes beside the cats are. The kid near the desks",
+    "model_prefers": " are",
+    "model_logit_diff": -0.682,
+    "program": " is"
+   },
+   {
+    "context": "The mother that the architects have. The doctor behind the trucks",
+    "model_prefers": " are",
+    "model_logit_diff": -1.513,
+    "program": " is"
+   },
+   {
+    "context": "The fathers that the parents inform go. The guys that the assistant does. The teacher is. The singer near the trucks",
+    "model_prefers": " do",
+    "model_logit_diff": -0.015,
+    "program": " does"
+   },
+   {
+    "context": "hat the guard is. The aunt behind the bike does. The poet that the skaters protect has. The singer that the parent likes",
+    "model_prefers": " go",
+    "model_logit_diff": -0.871,
+    "program": " goes"
+   },
+   {
+    "context": "The guys that the architects go. The friend that the assistants do. The girl has. The victim beside the chairs",
+    "model_prefers": " go",
+    "model_logit_diff": -0.301,
+    "program": " goes"
+   },
+   {
+    "context": "The boy that the architects like has. The guy that the architect influences",
+    "model_prefers": " do",
+    "model_logit_diff": -1.287,
+    "program": " does"
+   }
+  ]
+ }
+}

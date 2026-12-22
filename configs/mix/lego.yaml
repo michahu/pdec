@@ -1,0 +1,17 @@
+task: lego
+task_kwargs: {k: 5}
+policy: uniform
+policy_kwargs: {}
+n_layer: 6
+n_head: 4
+d_model: 128
+d_mlp: 512
+rotary_pct: 0.25
+steps: 20000
+batch_size: 128
+lr: 1.0e-3
+warmup: 500
+schedule: cosine
+eval_every: 100
+n_eval: 512
+n_ckpt: 40

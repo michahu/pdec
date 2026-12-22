@@ -1,0 +1,16 @@
+#!/bin/bash
+#SBATCH --job-name=olmix-heads
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32G
+#SBATCH --time=03:00:00
+#SBATCH --output=logs/%x-%A_%a.out
+set -euo pipefail
+source "${SLURM_SUBMIT_DIR:?submit from the repo root}/scripts/slurm/common.sh"
+OLMIX_RUNS="${OLMIX_RUNS:-runs_olmix}"
+RUN_LIST=()
+for arch in olmo pythia; do for arm in natural olmix; do for s in 42 43 44; do
+  RUN_LIST+=("$OLMIX_RUNS/150M/$arch/$arm/s$s"); done; done; done
+RUN="${RUN_LIST[$SLURM_ARRAY_TASK_ID]}"
+nvidia-smi -L
+python scripts/olmix/heads.py "$RUN" ${STEPS:+--steps "$STEPS"}

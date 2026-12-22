@@ -1,0 +1,29 @@
+size: "275m"
+seq_len: 2048
+global_batch_size: 32
+micro_batch_size: 4
+lr: 1.0e-3
+min_lr_frac: 0.1
+schedule: cosine
+weight_decay: 0.1
+betas: [0.9, 0.95]
+adam_eps: 1.0e-8
+grad_clip: 1.0
+z_loss_multiplier: 1.0e-5
+dtype: bfloat16
+grad_checkpointing: false
+log_every: 5
+attn_implementation: sdpa
+
+tokenizer: "allenai/Olmo-3-1025-7B"
+tokenizer_revision: "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+
+stages:
+  formal:
+    max_steps: 500
+    warmup_steps: 100
+    ckpt_mode: dense
+  c4:
+    max_steps: 10000
+    warmup_steps: 500
+    ckpt_mode: dense

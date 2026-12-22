@@ -1,0 +1,87 @@
+{
+ "task": "synth",
+ "revision": null,
+ "program": {
+  "match_tok": 0.6162109375,
+  "task_tok": 0.6162109375,
+  "coverage": 0.6162109375,
+  "match_seq": 0.6162109375,
+  "failures": [
+   {
+    "context": "<bos>Input:q=vall,l=val1,b=notq,y=notg,g=valb.Output:b=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:v=valj,a=notv,x=vali,i=val1,j=notx.Output:j=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:a=valt,k=valf,f=valz,z=val0,t=notk.Output:k=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:f=val0,x=valz,z=notk,r=valf,k=valr.Output:k=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:e=valw,j=note,b=val0,w=vali,i=notb.Output:w=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:v=valt,x=valv,t=vall,l=val1,i=notx.Output:v=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:y=val0,r=notz,z=valq,q=valy,d=notr.Output:z=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:t=notb,o=noty,b=vald,d=val0,y=valt.Output:t=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:k=noti,l=valt,i=notm,m=val0,t=valk.Output:t=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:i=noty,l=noti,h=notu,y=val1,u=notl.Output:u=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:n=val0,h=valj,j=notl,q=notn,l=notq.Output:j=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:t=valn,n=valm,z=val0,x=valt,m=valz.Output:t=val",
+    "model": "0",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:c=val0,s=notc,t=valb,b=noth,h=nots.Output:b=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:v=valc,e=valh,c=val1,k=notv,h=notk.Output:h=val",
+    "model": "1",
+    "program": null
+   },
+   {
+    "context": "<bos>Input:o=noty,e=valo,j=vale,d=valj,y=val1.Output:e=val",
+    "model": "0",
+    "program": null
+   }
+  ]
+ }
+}

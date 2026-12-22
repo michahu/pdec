@@ -1,0 +1,30 @@
+model: EleutherAI/pythia-160m
+revision: null
+device: cuda
+dtype: float32
+task: sva_simple
+task_kwargs: {n_context: [0, 3]}
+objective: null
+seed: 0
+
+ln_mode: linear
+position_groups: 8
+
+stages: [1, 2, 3]
+coef: [1.0e-3, 1.0e-3, 1.0e-3]
+max_steps: [4000, 3000, 3000]
+min_steps_after_converged: [500, 500, 500]
+pretrain_steps: [0, 0, 0]
+
+batch_size: 128
+n_repeat: 4
+init_sample_param: 10.0
+lr_sampler: 0.1
+lr_oa: 0.002
+lr_out_oa: 1.0e-4
+lr_ln_var: 0.01
+eval_batches: 20
+eval_batch_size: 128
+log_every: 50
+coef_warmup_steps: 500
+max_stage2_edges: 8000

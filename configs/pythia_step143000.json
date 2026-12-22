@@ -1,0 +1,86 @@
+{
+  "roles": {
+    "prev": {
+      "70m": [
+        "L2H1"
+      ],
+      "160m": [
+        "L1H2",
+        "L3H2"
+      ],
+      "410m": [
+        "L5H2",
+        "L3H1"
+      ],
+      "1b": [
+        "L3H5",
+        "L6H3"
+      ],
+      "1.4b": [
+        "L1H11"
+      ]
+    },
+    "person": {
+      "160m": [
+        "L5H8"
+      ],
+      "410m": [
+        "L10H1"
+      ],
+      "1b": [
+        "L9H6"
+      ]
+    },
+    "diffuse": {
+      "160m": [
+        "L6H4"
+      ],
+      "410m": [
+        "L13H2"
+      ],
+      "1b": [
+        "L13H7"
+      ]
+    },
+    "controller": {
+      "160m": [
+        "L11H11"
+      ],
+      "410m": [
+        "L19H3",
+        "L22H11"
+      ],
+      "1b": [
+        "L15H2",
+        "L15H7"
+      ]
+    }
+  },
+  "trajectory_extra": {
+    "160m": [],
+    "410m": [
+      "L5H9"
+    ],
+    "1b": [
+      "L3H6"
+    ]
+  },
+  "claim_tasks": {
+    "main_subject": {
+      "role": "diffuse",
+      "tasks": {
+        "160m": "sva_all",
+        "410m": "sva_all",
+        "1b": "sva_all"
+      }
+    },
+    "latest_person": {
+      "role": "person",
+      "tasks": {
+        "160m": "blimp_anaphor_gender_agreement",
+        "410m": "blimp_anaphor_number_agreement",
+        "1b": "blimp_anaphor_number_agreement"
+      }
+    }
+  }
+}
